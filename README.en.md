@@ -10,13 +10,13 @@
 
 **Monitor temperatures, load, fans and drives on Windows**
 
-[![Version](https://img.shields.io/github/v/release/dunghkjhhlkk1/Dash-Monitor?label=version&color=0d9488)](https://github.com/dunghkjhhlkk1/Dash-Monitor/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/dunghkjhhlkk1/Dash-Monitor/total?label=downloads&color=2dd4bf)](https://github.com/dunghkjhhlkk1/Dash-Monitor/releases)
+[![Version](https://img.shields.io/github/v/release/dungd0x61/Dash-Monitor?label=version&color=0d9488)](https://github.com/dungd0x61/Dash-Monitor/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/dungd0x61/Dash-Monitor/total?label=downloads&color=2dd4bf)](https://github.com/dungd0x61/Dash-Monitor/releases)
 ![Windows](https://img.shields.io/badge/Windows-64--bit-1d4ed8)
 
 <img src="docs/pulse.svg" width="880" alt="">
 
-## [⬇️ Download the latest release](https://github.com/dunghkjhhlkk1/Dash-Monitor/releases/latest)
+## [⬇️ Download the latest release](https://github.com/dungd0x61/Dash-Monitor/releases/latest)
 
 Unzip and run `DashMonitor.exe`, no installer needed. The app interface is in Vietnamese.
 

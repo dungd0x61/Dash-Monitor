@@ -10,13 +10,13 @@
 
 **Theo dõi nhiệt độ, tải, quạt và ổ đĩa trên Windows**
 
-[![Phiên bản](https://img.shields.io/github/v/release/dunghkjhhlkk1/Dash-Monitor?label=phi%C3%AAn%20b%E1%BA%A3n&color=0d9488)](https://github.com/dunghkjhhlkk1/Dash-Monitor/releases/latest)
-[![Lượt tải](https://img.shields.io/github/downloads/dunghkjhhlkk1/Dash-Monitor/total?label=l%C6%B0%E1%BB%A3t%20t%E1%BA%A3i&color=2dd4bf)](https://github.com/dunghkjhhlkk1/Dash-Monitor/releases)
+[![Phiên bản](https://img.shields.io/github/v/release/dungd0x61/Dash-Monitor?label=phi%C3%AAn%20b%E1%BA%A3n&color=0d9488)](https://github.com/dungd0x61/Dash-Monitor/releases/latest)
+[![Lượt tải](https://img.shields.io/github/downloads/dungd0x61/Dash-Monitor/total?label=l%C6%B0%E1%BB%A3t%20t%E1%BA%A3i&color=2dd4bf)](https://github.com/dungd0x61/Dash-Monitor/releases)
 ![Windows](https://img.shields.io/badge/Windows-64--bit-1d4ed8)
 
 <img src="docs/pulse.svg" width="880" alt="">
 
-## [⬇️ Tải bản mới nhất](https://github.com/dunghkjhhlkk1/Dash-Monitor/releases/latest)
+## [⬇️ Tải bản mới nhất](https://github.com/dungd0x61/Dash-Monitor/releases/latest)
 
 Giải nén rồi chạy `DashMonitor.exe`, không cần bộ cài.
 
