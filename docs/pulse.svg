@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="70" viewBox="0 0 880 70">
+<style>.l{fill:none;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}.r{stroke:#2dd4bf;stroke-dasharray:220 1000;animation:m 3s linear infinite}@keyframes m{from{stroke-dashoffset:1220}to{stroke-dashoffset:0}}</style>
+<path class="l" stroke="#2dd4bf" opacity=".22" d="M0 35H300l18-14 22 34 26-48 22 40 16-12H560l18-14 22 34 26-48 22 40 16-12H880"/>
+<path class="l r" d="M0 35H300l18-14 22 34 26-48 22 40 16-12H560l18-14 22 34 26-48 22 40 16-12H880"/>
+</svg>
