@@ -4,7 +4,7 @@
 
 <img src="docs/logo.png" width="112" alt="DashMonitor">
 
-# DashMonitor
+# DashMonitor – Phần mềm xem nhiệt độ CPU, GPU cho Windows
 
 ### ⚡ Gọn nhẹ · Một màn hình · Đủ thông tin
 
@@ -20,11 +20,13 @@
 
 Giải nén rồi chạy `DashMonitor.exe`, không cần bộ cài.
 
-<img src="docs/demo.gif" width="880" alt="DashMonitor">
+<img src="docs/demo.gif" width="880" alt="DashMonitor hiển thị nhiệt độ CPU, GPU, RAM, ổ đĩa trên Windows">
 
 <sub>Ảnh chụp bản 1.3.0 (sắp phát hành) với dữ liệu mẫu. Bản tải hiện tại là 1.1.1, giao diện có khác.</sub>
 
 </div>
+
+DashMonitor là phần mềm giám sát phần cứng máy tính: xem nhiệt độ CPU, card đồ họa (GPU) và ổ cứng, mức dùng RAM, tốc độ mạng, tốc độ đọc/ghi ổ đĩa, sức khỏe SSD và chỉnh tốc độ quạt trên bo mạch có hỗ trợ.
 
 ## ⚡ Vì sao chọn DashMonitor?
 

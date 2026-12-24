@@ -4,7 +4,7 @@
 
 <img src="docs/logo.png" width="112" alt="DashMonitor">
 
-# DashMonitor
+# DashMonitor – CPU & GPU temperature monitor for Windows
 
 ### ⚡ Lightweight · One screen · Everything at a glance
 
@@ -20,11 +20,13 @@
 
 Unzip and run `DashMonitor.exe`, no installer needed. The app interface is in Vietnamese.
 
-<img src="docs/demo.gif" width="880" alt="DashMonitor">
+<img src="docs/demo.gif" width="880" alt="DashMonitor showing CPU, GPU, RAM and disk readings on Windows">
 
 <sub>Screenshots of 1.3.0 (coming soon) with sample data. The current download is 1.1.1 and looks different.</sub>
 
 </div>
+
+DashMonitor is a PC hardware monitor: check CPU, graphics card (GPU) and drive temperatures, RAM usage, network speed, disk read/write speed and SSD health, and control fan speed on supported motherboards.
 
 ## ⚡ Why DashMonitor?
 
