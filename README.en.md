@@ -28,7 +28,7 @@ Unzip and run `DashMonitor.exe`, no installer needed. The app interface is in Vi
 
 ## ⚡ Why DashMonitor?
 
-- 🪶 **Lightweight:** written in Rust, a download of a few MB
+- 🚀 **Very light:** a download of a few MB, runs directly, no installation needed
 - 👀 **One glance:** key readings on a single screen
 - 🔔 **Early warning:** alerts for overheating and nearly full RAM or drives
 
@@ -41,7 +41,7 @@ Unzip and run `DashMonitor.exe`, no installer needed. The app interface is in Vi
 | 💾 **Drives** | Capacity, read/write speed, SSD health |
 | 🌀 **Fans** | Speed control on supported motherboards |
 | 📌 **System tray** | Hover the icon for a quick view |
-| 🪟 **Windows** | Start with Windows, full screen (F11) |
+| 💻 **Windows** | Start with Windows, full screen (F11) |
 | 🌗 **Light / dark** | From 1.3.0 |
 | 🧰 **Installs missing components** | From 1.3.0 |
 

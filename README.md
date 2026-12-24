@@ -28,7 +28,7 @@ Giải nén rồi chạy `DashMonitor.exe`, không cần bộ cài.
 
 ## ⚡ Vì sao chọn DashMonitor?
 
-- 🪶 **Gọn nhẹ:** viết bằng Rust, file tải vài MB
+- 🚀 **Rất nhẹ:** file tải khoảng vài MB, chạy trực tiếp, không cần cài đặt
 - 👀 **Nhìn một lần là đủ:** các thông số chính nằm trên một màn hình
 - 🔔 **Báo sớm:** cảnh báo khi máy quá nóng, RAM hoặc ổ đĩa sắp đầy
 
@@ -41,7 +41,7 @@ Giải nén rồi chạy `DashMonitor.exe`, không cần bộ cài.
 | 💾 **Ổ đĩa** | Dung lượng, tốc độ đọc/ghi, sức khỏe SSD |
 | 🌀 **Quạt** | Chỉnh tốc độ nếu bo mạch hỗ trợ |
 | 📌 **Khay hệ thống** | Rê chuột vào biểu tượng để xem nhanh |
-| 🪟 **Windows** | Khởi động cùng máy, toàn màn hình (F11) |
+| 💻 **Windows** | Khởi động cùng máy, toàn màn hình (F11) |
 | 🌗 **Nền sáng / tối** | Từ bản 1.3.0 |
 | 🧰 **Tự cài thành phần thiếu** | Từ bản 1.3.0 |
 
