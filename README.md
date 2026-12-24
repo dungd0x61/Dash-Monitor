@@ -10,9 +10,9 @@
 
 ## Cài đặt
 
-1. Cài [.NET 8 Runtime](https://dotnet.microsoft.com/download/dotnet/8.0) (x64).
-2. Thoát bản cũ, giải nén file zip vào thư mục mới.
-3. Chạy `DashMonitor.exe` và chấp nhận yêu cầu quyền quản trị.
+1. Thoát bản cũ, giải nén file zip vào thư mục mới.
+2. Chạy `DashMonitor.exe` và chấp nhận yêu cầu quyền quản trị.
+3. Nếu máy chưa có .NET 8 Runtime, ứng dụng sẽ hỏi để tải và cài từ Microsoft (cần mạng).
 
 ## Thành phần bên thứ ba
 
