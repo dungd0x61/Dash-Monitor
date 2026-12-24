@@ -57,15 +57,8 @@ Có từ bản 1.3.0 (sắp phát hành).
 
 1. Thoát bản cũ, giải nén file zip vào thư mục mới.
 2. Chạy `DashMonitor.exe` và chấp nhận yêu cầu quyền quản trị.
-3. Nếu máy chưa có .NET 8 Runtime: bản 1.1.1 sẽ hỏi trước khi tải từ Microsoft. Từ bản 1.3.0, app tự cài ngầm .NET 8 và driver [PawnIO](https://github.com/namazso/PawnIO.Setup) (đọc nhiệt độ CPU, quạt). Cần có mạng.
 
 ## ⚠️ Lưu ý
 
 - Nếu Windows hiện **"Windows protected your PC"**: bấm **More info** → **Run anyway** (app chưa được ký số).
 - Chỉnh quạt quá thấp có thể làm máy nóng, hãy theo dõi nhiệt độ khi chỉnh.
-
-## 📦 Thành phần bên thứ ba
-
-- [LibreHardwareMonitorLib](https://github.com/LibreHardwareMonitor/LibreHardwareMonitor) (MPL-2.0)
-- Be Vietnam Pro (SIL OFL 1.1)
-- [Lucide](https://lucide.dev) (ISC)

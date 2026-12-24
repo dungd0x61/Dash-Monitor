@@ -57,15 +57,8 @@ Available from 1.3.0 (coming soon).
 
 1. Quit the old version and unzip into a new folder.
 2. Run `DashMonitor.exe` and accept the administrator prompt.
-3. If .NET 8 Runtime is missing: 1.1.1 asks before downloading it from Microsoft. From 1.3.0 the app silently installs .NET 8 and the [PawnIO](https://github.com/namazso/PawnIO.Setup) driver (CPU temperature, fans). Internet required.
 
 ## ⚠️ Notes
 
 - If Windows shows **"Windows protected your PC"**: click **More info** → **Run anyway** (the app is not code-signed).
 - Setting fans too low can overheat the machine; watch temperatures while adjusting.
-
-## 📦 Third-party components
-
-- [LibreHardwareMonitorLib](https://github.com/LibreHardwareMonitor/LibreHardwareMonitor) (MPL-2.0)
-- Be Vietnam Pro (SIL OFL 1.1)
-- [Lucide](https://lucide.dev) (ISC)
