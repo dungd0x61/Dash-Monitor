@@ -22,7 +22,7 @@ Unzip and run `DashMonitor.exe`, no installer needed. The app interface is in Vi
 
 <img src="docs/demo.gif" width="880" alt="DashMonitor showing CPU, GPU, RAM and disk readings on Windows">
 
-<sub>Screenshots of 1.3.0 (coming soon) with sample data. The current download is 1.1.1 and looks different.</sub>
+<sub>Screenshots use sample data.</sub>
 
 </div>
 
@@ -44,12 +44,11 @@ DashMonitor is a PC hardware monitor: check CPU, graphics card (GPU) and drive t
 | 🌀 **Fans** | Speed control on supported motherboards |
 | 📌 **System tray** | Hover the icon for a quick view |
 | 💻 **Windows** | Start with Windows, full screen (F11) |
-| 🌗 **Light / dark** | From 1.3.0 |
-| 🧰 **Installs missing components** | From 1.3.0 |
+| 🌗 **Light / dark** | Switch with one button |
+| 🧰 **Installs missing components** | Silently on launch (internet required) |
+| 🔄 **Updates** | Check for a new version in Settings |
 
 ## 🌗 Dark and light
-
-Available from 1.3.0 (coming soon).
 
 | Dark | Light |
 |:---:|:---:|

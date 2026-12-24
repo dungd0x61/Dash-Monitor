@@ -22,7 +22,7 @@ Giải nén rồi chạy `DashMonitor.exe`, không cần bộ cài.
 
 <img src="docs/demo.gif" width="880" alt="DashMonitor hiển thị nhiệt độ CPU, GPU, RAM, ổ đĩa trên Windows">
 
-<sub>Ảnh chụp bản 1.3.0 (sắp phát hành) với dữ liệu mẫu. Bản tải hiện tại là 1.1.1, giao diện có khác.</sub>
+<sub>Ảnh chụp với dữ liệu mẫu.</sub>
 
 </div>
 
@@ -44,12 +44,11 @@ DashMonitor là phần mềm giám sát phần cứng máy tính: xem nhiệt đ
 | 🌀 **Quạt** | Chỉnh tốc độ nếu bo mạch hỗ trợ |
 | 📌 **Khay hệ thống** | Rê chuột vào biểu tượng để xem nhanh |
 | 💻 **Windows** | Khởi động cùng máy, toàn màn hình (F11) |
-| 🌗 **Nền sáng / tối** | Từ bản 1.3.0 |
-| 🧰 **Tự cài thành phần thiếu** | Từ bản 1.3.0 |
+| 🌗 **Nền sáng / tối** | Đổi bằng một nút bấm |
+| 🧰 **Tự cài thành phần thiếu** | Cài ngầm khi mở app (cần mạng) |
+| 🔄 **Cập nhật** | Nút kiểm tra bản mới trong Cài đặt |
 
 ## 🌗 Nền tối và nền sáng
-
-Có từ bản 1.3.0 (sắp phát hành).
 
 | Tối | Sáng |
 |:---:|:---:|
