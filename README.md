@@ -30,7 +30,7 @@ DashMonitor là phần mềm giám sát phần cứng máy tính: xem nhiệt đ
 
 ## ⚡ Vì sao chọn DashMonitor?
 
-- 🚀 **Rất nhẹ:** file tải khoảng vài MB, chạy trực tiếp, không cần cài đặt
+- 🚀 **Rất nhẹ:** file tải 5 MB, chạy trực tiếp, không cần cài đặt
 - 👀 **Nhìn một lần là đủ:** các thông số chính nằm trên một màn hình
 - 🔔 **Báo sớm:** cảnh báo khi máy quá nóng, RAM hoặc ổ đĩa sắp đầy
 
