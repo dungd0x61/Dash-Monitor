@@ -46,6 +46,7 @@ DashMonitor is a PC hardware monitor: check CPU, graphics card (GPU) and drive t
 | 💻 **Windows** | Start with Windows, full screen (F11) |
 | 🌗 **Light / dark** | Switch with one button |
 | 🧰 **Installs missing components** | Silently on launch (internet required) |
+| 🌐 **Languages** | English and Vietnamese, follows your Windows language |
 | 🔄 **Updates** | Check for a new version in Settings |
 
 ## 🌗 Dark and light

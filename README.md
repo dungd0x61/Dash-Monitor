@@ -46,6 +46,7 @@ DashMonitor là phần mềm giám sát phần cứng máy tính: xem nhiệt đ
 | 💻 **Windows** | Khởi động cùng máy, toàn màn hình (F11) |
 | 🌗 **Nền sáng / tối** | Đổi bằng một nút bấm |
 | 🧰 **Tự cài thành phần thiếu** | Cài ngầm khi mở app (cần mạng) |
+| 🌐 **Ngôn ngữ** | Tiếng Việt và tiếng Anh, tự theo ngôn ngữ Windows |
 | 🔄 **Cập nhật** | Nút kiểm tra bản mới trong Cài đặt |
 
 ## 🌗 Nền tối và nền sáng
