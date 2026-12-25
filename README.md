@@ -6,7 +6,7 @@
 
 # DashMonitor – Phần mềm xem nhiệt độ CPU, GPU cho Windows
 
-### ⚡ Gọn nhẹ · Một màn hình · Đủ thông tin
+### ⚡ Siêu nhẹ 5 MB · Một màn hình · Đủ thông tin
 
 **Theo dõi nhiệt độ, tải, quạt và ổ đĩa trên Windows**
 
