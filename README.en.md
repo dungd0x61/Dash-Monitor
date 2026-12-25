@@ -30,7 +30,7 @@ DashMonitor is a PC hardware monitor: check CPU, graphics card (GPU) and drive t
 
 ## ⚡ Why DashMonitor?
 
-- 🚀 **Very light:** a download of a few MB, runs directly, no installation needed
+- 🚀 **Very light:** only 5 MB, runs directly, no installation needed
 - 👀 **One glance:** key readings on a single screen
 - 🔔 **Early warning:** alerts for overheating and nearly full RAM or drives
 
