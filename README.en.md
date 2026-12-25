@@ -6,7 +6,7 @@
 
 # DashMonitor – CPU & GPU temperature monitor for Windows
 
-### ⚡ Lightweight · One screen · Everything at a glance
+### ⚡Super Lightweight 5 MB · One screen · Everything at a glance
 
 **Monitor temperatures, load, fans and drives on Windows**
 
