@@ -43,6 +43,7 @@ DashMonitor là phần mềm giám sát phần cứng máy tính: xem nhiệt đ
 | 💾 **Ổ đĩa** | Dung lượng, tốc độ đọc/ghi, sức khỏe SSD |
 | 🌀 **Quạt** | Chỉnh tốc độ nếu bo mạch hỗ trợ |
 | 📌 **Khay hệ thống** | Rê chuột vào biểu tượng để xem nhanh |
+| 🖥️ **Lối tắt** | Thêm ra Desktop trong Cài đặt; mở lần nữa không tạo thêm cửa sổ |
 | 💻 **Windows** | Khởi động cùng máy, toàn màn hình (F11) |
 | 🌗 **Nền sáng / tối** | Đổi bằng một nút bấm |
 | 🧰 **Tự cài thành phần thiếu** | Cài ngầm khi mở app (cần mạng) |

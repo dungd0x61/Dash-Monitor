@@ -43,6 +43,7 @@ DashMonitor is a PC hardware monitor: check CPU, graphics card (GPU) and drive t
 | 💾 **Drives** | Capacity, read/write speed, SSD health |
 | 🌀 **Fans** | Speed control on supported motherboards |
 | 📌 **System tray** | Hover the icon for a quick view |
+| 🖥️ **Shortcut** | Add to the desktop from Settings; opening again reuses the same window |
 | 💻 **Windows** | Start with Windows, full screen (F11) |
 | 🌗 **Light / dark** | Switch with one button |
 | 🧰 **Installs missing components** | Silently on launch (internet required) |
